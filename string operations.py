@@ -54,3 +54,11 @@ text = "   Python   "
 print(text.strip())
 print(text.lstrip())
 print(text.rstrip())
+
+text = "Python Programming"
+print(text.upper())
+print(text.lower())
+print(text.title())
+
+text = "I like Java"
+print(text.replace("Java", "Python"))
