@@ -3,7 +3,7 @@
 num1=int(input("Enter first number: "))
 num2=int(input("Enter second number: "))
 
-#output=sum
+#output=sum of two numbers
 
 
 sum=num1+num2
