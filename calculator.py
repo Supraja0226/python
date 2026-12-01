@@ -1,3 +1,5 @@
+#input=num1 , num2 , operator
+
 num1=float(input("Enter first number: "))
 num2=float(input("Enter second number: "))
 operator=input("Enter a operator: ")
@@ -12,4 +14,3 @@ elif(operator=="/"):
     print(f"Division of two numbers {num1/num2}")
 else:
     print("Invalid choice")
-    
