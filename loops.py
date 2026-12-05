@@ -1,0 +1,25 @@
+#print numbers from 1 to n 
+
+n=int(input("Enter a number: "))
+#while loop
+i=1
+while i<=n:
+    print(i)
+    i+=1
+#for loop
+
+for i in range(1,n+1):
+    print(i)
+    
+#sum of N natural numbers
+
+n=int(input("Give n value: "))
+
+#while loop
+i=1
+sum=0
+while i<=n:
+   sum=i+sum
+   i+=1
+print(sum)     
+    
