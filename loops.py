@@ -15,11 +15,18 @@ for i in range(1,n+1):
 
 n=int(input("Give n value: "))
 
-#while loop
 i=1
 sum=0
 while i<=n:
    sum=i+sum
    i+=1
 print(sum)     
-    
+
+#print even numbers from 1 to n
+
+n=int(input("Enter a number: "))
+i=1
+while i<=n:
+    if i%2==0:
+        print(i)
+    i+=1
