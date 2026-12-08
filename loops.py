@@ -30,10 +30,6 @@ while i<=n:
     if i%2==0:
         print(i)
     i+=1
-
-
-for i in range(2, 21, 2):
-    print(i)
     
     
 i = 10
@@ -41,3 +37,14 @@ i = 10
 while i >= 1:
     print(i)
     i -= 1
+    
+#Print odd numbers from 1 to 20
+for i in range(1, 21, 2):
+    print(i)
+    
+
+#Sum of numbers from 1 to 5
+total = 0
+for i in range(1, 6):
+    total += i
+print(total)
