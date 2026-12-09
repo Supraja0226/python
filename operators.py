@@ -82,3 +82,9 @@ print(a is c)      # False
 print(a == c)      # True
 print(a is not c)  # True
 
+a = 15
+b = 4
+
+result = a ** 2 // b + a % b
+print(result)
+
