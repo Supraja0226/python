@@ -64,5 +64,21 @@ a=7
 print(7 is a)
 print(7 is not a)
 
+num1 = 1234
 
+last_digit = num1 % 10
+remaining = num1 // 10
+
+print(last_digit)
+print(remaining)
+
+
+a = [10, 20, 30]
+b = a
+c = [10, 20, 30]
+
+print(a is b)      # True
+print(a is c)      # False
+print(a == c)      # True
+print(a is not c)  # True
 
