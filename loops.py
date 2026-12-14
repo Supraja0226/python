@@ -48,3 +48,55 @@ total = 0
 for i in range(1, 6):
     total += i
 print(total)
+    
+i=1
+while i<=5:
+    print("Hi")
+    i+=1
+    
+i=5
+while i>=1:
+    print(i)
+    i-=1
+    
+print("Loop ended here")
+
+#Mulitiplication table 
+
+n=5
+i=1
+while i<=10:
+    print(n*i)
+    i+=1
+    
+i=1
+while i<=10:
+    print(i**2)
+    i+=1
+ 
+i=1
+while i<=5:
+    print("Hi")
+    if(i==3):
+        break
+    i+=1
+       
+i=1
+while i<=5:
+    if(i==3):
+        i+=1
+        continue
+    print(i)
+    i+=1
+    
+str="Hello, World!"
+for char in str:
+    if(char=='o'):
+        print("o found")
+        break
+    print(char)
+    
+nums=[1,4,9,16,25,36,49,64,81,100] 
+
+for el in nums:
+    print(el)
