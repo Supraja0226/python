@@ -106,3 +106,11 @@ for i in range(2,11,2):
     
 for i in range(1,11,2):
     print(i)
+    
+num = 5
+fact = 1
+
+for i in range(1, num + 1):
+    fact *= i
+
+print("Factorial:", fact)
