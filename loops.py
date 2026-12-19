@@ -114,3 +114,14 @@ for i in range(1, num + 1):
     fact *= i
 
 print("Factorial:", fact)
+
+
+
+n = 12345
+count = 0
+
+while n > 0:
+    count += 1
+    n //= 10
+
+print("Digits:", count)
